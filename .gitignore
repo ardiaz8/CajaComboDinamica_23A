@@ -13,5 +13,5 @@ out/
 build/
 *.class
 
-# Archivos de NetBeans (si usaste este IDE)
+# Archivos de NetBeans
 test/
